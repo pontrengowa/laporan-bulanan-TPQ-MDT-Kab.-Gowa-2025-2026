@@ -1,0 +1,7 @@
+
+:root{--kemenag-green:#075e24;--kemenag-gold:#d4af37}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;}
+.navbar-brand{font-weight:700}
+.btn-warning{background:var(--kemenag-gold);border-color:var(--kemenag-gold);color:#0b2b16}
+.card-title.text-success{color:var(--kemenag-green) !important}
+.preview-img{width:80px;height:80px;object-fit:cover;border-radius:8px;border:1px solid #ddd}

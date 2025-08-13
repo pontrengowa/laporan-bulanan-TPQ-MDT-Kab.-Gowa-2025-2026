@@ -1,0 +1,9 @@
+
+Panduan - Laporan Bulanan TPQ & MDT (Kemenag theme)
+1. Offline mode (klik index.html) - aplikasi berjalan tanpa server.
+2. Untuk akses LAN: jalankan run_lan.bat (Windows) atau run_lan.sh (Mac/Linux).
+3. Untuk hosting online (GitHub Pages):
+   - Buat repo, upload all files, enable Pages (branch main / root).
+   - Akses via https://username.github.io/repo/
+4. Backup: gunakan Export JSON, impor via Import JSON.
+5. PWA: Install via browser (Add to Home Screen).
